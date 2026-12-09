@@ -1,20 +1,20 @@
 {
-  "name": "axe_selenium_python",
-  "package": "axe-selenium-python",
-  "version": "1.0.0",
-  "title": "مكتبة axe_selenium_python — مكتبة axe_selenium_python للغة APL للغة APL",
-  "description": "مكتبة axe_selenium_python للغة APL. كلمات عربية للغة APL تلف حزمة axe_selenium_python.",
-  "entry": "axe_selenium_python_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "axe-selenium-python"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "axe_selenium_python"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-axe_selenium_python"
+ "name": "axe_selenium_python",
+ "package": "axe-selenium-python",
+ "version": "1.0.0",
+ "title": "مكتبة axe_selenium_python للغة APL",
+ "description": "مكتبة axe_selenium_python للغة APL. كلمات عربية للغة APL تلف حزمة axe_selenium_python.",
+ "entry": "axe_selenium_python_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "axe-selenium-python"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "axe_selenium_python"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-axe_selenium_python"
 }
