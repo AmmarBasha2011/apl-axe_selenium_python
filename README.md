@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة axe_selenium_python للغة APL
 
 مكتبة axe_selenium_python للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `axe_selenium_python`.
